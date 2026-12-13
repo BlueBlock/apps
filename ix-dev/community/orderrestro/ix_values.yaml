@@ -1,10 +1,10 @@
 images:
   backend_image:
     repository: ghcr.io/raktim94/nodedr-restaurant-pos-backend
-    tag: "1.49.0@sha256:723ee2370681c5cabb0f116b04bb08343ed3d25aeeaa78b25153cda690126ff9"
+    tag: "1.51.0@sha256:c27c42180bbb1c6af8fc2d23837e58bb8514ad2621ebdeaa1b97b402ca3cb8c2"
   image:
     repository: ghcr.io/raktim94/nodedr-restaurant-pos-web
-    tag: "1.49.0@sha256:bbdba40080a055490652f51f481f5256566adacae8b8b6674410569255c4920f"
+    tag: "1.51.0@sha256:59c464b51aae811a6738a6bae21249d7d86f8dbcd73bc0ae1ad40271c78fa84c"
   container_utils_image:
     repository: ghcr.io/truenas/containers/container-utils
     tag: "1.1.2@sha256:6ddfdc314af9d18cfacb836ad266ef0ed91fecaa3686b20be72e464972860c08"

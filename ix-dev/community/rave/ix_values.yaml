@@ -1,7 +1,7 @@
 images:
   image:
     repository: ghcr.io/henrikekblad/rave-aio
-    tag: "0.13.1@sha256:fefddc647b5ed295a0429c2c8eb7bb3e0ad066ab017180ae8f84e36d3c5aaf7d"
+    tag: "0.15.0@sha256:ab3021e3599fcb806d61180df1f48f940ccc7c93a8d69d167497b005ffa6f29a"
   tika_image:
     repository: apache/tika
     tag: "3.4.0.0-full@sha256:33d96e4c936b4bc716e9ca310a2e8d93f609be55571e9f777ae247e85462306f"

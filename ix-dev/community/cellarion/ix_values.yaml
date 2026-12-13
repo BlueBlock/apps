@@ -1,16 +1,16 @@
 images:
   image:
     repository: ghcr.io/jagduvi1/cellarion-backend
-    tag: "1.334.0@sha256:9abb9fcd436023f894af2d2eebb640804219069b8e99619314f0d7ac13a29679"
+    tag: "1.336.0@sha256:a5feaa05afbf3b8329803207398162fc3e56a9944b6950aa72e724649845f0b6"
   container_utils_image:
     repository: ghcr.io/truenas/containers/container-utils
     tag: "1.1.2@sha256:6ddfdc314af9d18cfacb836ad266ef0ed91fecaa3686b20be72e464972860c08"
   frontend_image:
     repository: ghcr.io/jagduvi1/cellarion-frontend
-    tag: "1.334.0@sha256:a88534ce92248869a22284d2a2548ff1ad425e2cf6f3583430f2b8b5c21c987f"
+    tag: "1.336.0@sha256:6c4a179ad9af436d615251f0de2e7efe83c8b0a8f9f3f55fa01ea46f6c11629d"
   rembg_image:
     repository: ghcr.io/jagduvi1/cellarion-rembg
-    tag: "1.334.0@sha256:9013322ba65086daabeff644420114cc34a1f0231137ef3323dd63426d911dd8"
+    tag: "1.336.0@sha256:9a67cc2b3821412134877954bb4a144793e2e0e7adbcd0534b2b69ebcaa124a0"
   mongo_image:
     repository: mongo
     tag: "8.3.18@sha256:19ff07e5287e53fda5f44b72880109fda006d97f3120f512b10af9ccbf6c2b77"
