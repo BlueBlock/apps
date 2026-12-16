@@ -4,7 +4,7 @@
     "python@3.11",
     "ruff@latest",
     "git@latest",
-    "pyright@latest",
+    "pyright@1.1.415",
     "uv@latest"
   ],
   "env": {

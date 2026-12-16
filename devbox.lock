@@ -63,9 +63,9 @@
       "last_modified": "2026-11-12T14:50:34Z",
       "resolved": "github:NixOS/nixpkgs/2074cc672349f14240fb7ea90d509e0b643e9dd4?lastModified=1794495034&narHash=sha256-E0hYoioqUtM2XmPPvYYpJgdADF5AW9oOoPSEiM9dTHQ%3D"
     },
-    "pyright@latest": {
-      "last_modified": "2026-12-01T01:59:09Z",
-      "resolved": "github:NixOS/nixpkgs/478c8314389ef60a6286b825d8ab363ab62f73bd#pyright",
+    "pyright@1.1.415": {
+      "last_modified": "2026-12-14T05:45:51Z",
+      "resolved": "github:NixOS/nixpkgs/72a34294124e3cd4456561593ca31c92dfe2faa2#pyright",
       "source": "devbox-search",
       "version": "1.1.415",
       "systems": {
@@ -73,31 +73,31 @@
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/8i3q3ysqs8jsfydqyanzpryfrpd89cmk-pyright-1.1.415",
+              "path": "/nix/store/wfzr8qz9axg71r3c6pxh5vc8nx7ikckg-pyright-1.1.415",
               "default": true
             }
           ],
-          "store_path": "/nix/store/8i3q3ysqs8jsfydqyanzpryfrpd89cmk-pyright-1.1.415"
+          "store_path": "/nix/store/wfzr8qz9axg71r3c6pxh5vc8nx7ikckg-pyright-1.1.415"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/4dm9rc298p6m4q8fm6xmrm43brpszl0c-pyright-1.1.415",
+              "path": "/nix/store/azi3ss3qsdwakarzp3abrh7zajmp9m73-pyright-1.1.415",
               "default": true
             }
           ],
-          "store_path": "/nix/store/4dm9rc298p6m4q8fm6xmrm43brpszl0c-pyright-1.1.415"
+          "store_path": "/nix/store/azi3ss3qsdwakarzp3abrh7zajmp9m73-pyright-1.1.415"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/vb6s73i3mfr993zvlk0r3bg9y81m81ns-pyright-1.1.415",
+              "path": "/nix/store/q7lf47999m4x4f3a4rvvy3z1rdpzp4x9-pyright-1.1.415",
               "default": true
             }
           ],
-          "store_path": "/nix/store/vb6s73i3mfr993zvlk0r3bg9y81m81ns-pyright-1.1.415"
+          "store_path": "/nix/store/q7lf47999m4x4f3a4rvvy3z1rdpzp4x9-pyright-1.1.415"
         }
       }
     },
